@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5faf6;
+  color: #2c3e35;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  color: #2e7d32;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #e8f5e9, #c8e6c9);
+  border: 2px solid #a5d6a7;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(46, 125, 50, 0.15);
+  padding: 12px 30px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.divisor {
+  width: 120px;
+  height: 3px;
+  background: linear-gradient(90deg, #a5d6a7, #66bb6a, #a5d6a7);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.subtitulo {
+  font-size: 1.5rem;
+  color: #388e3c;
+  margin-bottom: 40px;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  color: #2e7d32;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+section {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 25px 30px;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 40px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+select, input, button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #a5d6a7;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #43a047;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #2e7d32;
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #dcedc8;
+}
+
+th {
+  background-color: #66bb6a;
+  color: white;
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background-color: #f1f8e9;
+}
+
+#totais p {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed #c5e1a5;
+  padding-bottom: 6px;
+}
+
+#totais p span {
+  font-weight: bold;
+  color: #388e3c;
+}

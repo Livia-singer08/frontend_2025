@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClínicaVida+ | Gestão de Consultas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <h1 class="titulo-principal">ClínicaVida+</h1>
+  <h2 class="subtitulo">Gestão de Consultas</h2>
+  </header>
+
+  <section class="tabela-section">
+    <h2>Tabela de Consultas</h2>
+
+    <div class="filtros">
+      <select id="statusFiltro">
+        <option value="todos">Todos</option>
+        <option value="agendada">Agendada</option>
+        <option value="em andamento">Em andamento</option>
+        <option value="finalizada">Finalizada</option>
+      </select>
+
+      <input type="text" id="busca" placeholder="Buscar por paciente ou especialidade...">
+      <button id="btnBuscar">Buscar</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Paciente</th>
+          <th>Telefone</th>
+          <th>Médico</th>
+          <th>Especialidade</th>
+          <th>Data</th>
+          <th>Hora</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="corpoTabela"></tbody>
+    </table>
+  </section>
+
+  <section class="relatorio-section">
+    <h2>Relatório de Totais</h2>
+    <div id="totais"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
